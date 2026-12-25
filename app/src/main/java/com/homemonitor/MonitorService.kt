@@ -58,8 +58,8 @@ import java.util.concurrent.TimeUnit
 class MonitorService : LifecycleService() {
 
     companion object {
-        private const val BOT_TOKEN = "YOUR-TELEGRAM-BOT-TOKEN"   
-        private const val CHAT_ID   = "YOUR-CHAT-ID"     
+        private const val BOT_TOKEN = "9220664944:AAEb_OYS_GNOWxC8YR7UGoFRHaX9IYABPV8"   
+        private const val CHAT_ID   = "6734833733"     
 
         private const val TAG                = "MonitorService"
         private const val NOTIFICATION_ID    = 1001
